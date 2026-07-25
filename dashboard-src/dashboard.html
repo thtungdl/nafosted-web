@@ -4254,7 +4254,7 @@
   function fmtD(d){ return (d.getDate()<10?'0':'')+d.getDate()+'/'+(d.getMonth()+1<10?'0':'')+(d.getMonth()+1); }
   function ymd(d){ return d.getFullYear()+'-'+((d.getMonth()+1)<10?'0':'')+(d.getMonth()+1)+'-'+(d.getDate()<10?'0':'')+d.getDate(); }
 
-  var reports=[], pendingFiles=[], currentWho='', currentWeek=curWeek;
+  var reports=[], pendingFiles=[], currentWho='', currentWeek=curWeek, loadErrBCT='';
 
   function $(id){ return document.getElementById(id); }
   function esc(s){ return String(s==null?"":s).replace(/[&<>"]/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c];}); }
@@ -4303,9 +4303,16 @@
   }
 
   function loadReports(cb){
-    function apply(d){ if(d && Array.isArray(d.reports)) reports=d.reports; if(cb) cb(); }
+    // Phân biệt "chưa có báo cáo" với "không đọc được Drive": server trả {error:…} khi kết nối Drive
+    // lỗi/hết hạn → phải nói rõ, không được hiện "Chưa có báo cáo nào" gây hiểu sai là mất dữ liệu.
+    function apply(d){
+      if(d && d.error) loadErrBCT=String(d.error);
+      else { loadErrBCT=''; if(d && Array.isArray(d.reports)) reports=d.reports; }
+      if(cb) cb();
+    }
     if(HOSTED_BCT){
-      fetch('/api/store?type=baocaotuan',{credentials:'same-origin'}).then(function(r){return r.json();}).then(apply).catch(function(){ if(cb) cb(); });
+      fetch('/api/store?type=baocaotuan',{credentials:'same-origin'}).then(function(r){return r.json();}).then(apply)
+        .catch(function(){ loadErrBCT='Không gọi được /api/store'; if(cb) cb(); });
     } else {
       try{ var ls=localStorage.getItem('nafosted_baocaotuan'); if(ls) apply({reports:JSON.parse(ls)}); }catch(e){}
       var s=document.createElement('script'); s.src='nafosted-baocaotuan.js?'+Date.now();
@@ -4359,6 +4366,13 @@
     var titleEl=$('bct-history-title'), hintEl=$('bct-history-hint');
     if(titleEl) titleEl.textContent=(IS_ADMIN?'Tất cả báo cáo đã nộp ('+mine.length+')':'Báo cáo của tôi');
     if(hintEl) hintEl.textContent=(IS_ADMIN?'Nội dung + phụ lục toàn bộ báo cáo tuần của các thành viên, mới nhất trước.':'');
+    if(loadErrBCT){
+      var hetPhien=/unauthorized/i.test(loadErrBCT);
+      box.innerHTML='<div class="narrbox" style="border-left-color:var(--red)"><b>⚠ '+(hetPhien?'Phiên đăng nhập đã hết.':'Không đọc được dữ liệu báo cáo từ Google Drive.')+'</b>'
+        + '<div style="margin-top:4px;font-size:.85rem;color:var(--muted)">'+(hetPhien?'Tải lại trang để đăng nhập lại.':'Kết nối Drive của hệ thống lỗi hoặc đã hết hạn — báo cáo đã nộp vẫn còn nguyên trên Drive, chỉ chưa đọc lên được. Cần chủ nhiệm cấp lại kết nối Drive.')+'</div>'
+        + '<div style="margin-top:4px;font-size:.78rem;color:var(--muted);font-style:italic">Chi tiết: '+esc(loadErrBCT)+'</div></div>';
+      return;
+    }
     if(!mine.length){ box.innerHTML='<div class="gform-hint">Chưa có báo cáo nào.</div>'; return; }
     box.innerHTML = mine.map(function(r){
       var files=(r.phuLuc||[]).map(function(f){ return f.link?('<a href="'+esc(f.link)+'" target="_blank" rel="noopener">'+esc(f.tenChuan)+'</a>'):esc(f.tenChuan); }).join(' · ');
@@ -4674,6 +4688,14 @@
   function fmtDM(iso){ if(!iso) return ''; var p=String(iso).split('-'); return p.length>=3?(p[2]+'/'+p[1]):iso; }
   function render(data){
     var root=document.getElementById('thbc-root'); if(!root) return;
+    // Lỗi đọc Drive ≠ chưa có bản tổng hợp — nói rõ để không hiểu sai là mất dữ liệu.
+    if(data && data.error){
+      var hetPhien=/unauthorized/i.test(String(data.error));
+      root.innerHTML='<div class="narrbox" style="border-left-color:var(--red)"><b>⚠ '+(hetPhien?'Phiên đăng nhập đã hết.':'Không đọc được bản tổng hợp từ Google Drive.')+'</b>'
+        + '<div style="margin-top:4px;font-size:.85rem;color:var(--muted)">'+(hetPhien?'Tải lại trang để đăng nhập lại.':'Kết nối Drive của hệ thống lỗi hoặc đã hết hạn. Dữ liệu vẫn còn trên Drive. Cần chủ nhiệm cấp lại kết nối Drive.')+'</div>'
+        + '<div style="margin-top:4px;font-size:.78rem;color:var(--muted);font-style:italic">Chi tiết: '+esc(data.error)+'</div></div>';
+      return;
+    }
     var items=(data&&Array.isArray(data.items))?data.items.slice():[];
     if(!items.length){ root.innerHTML='<div class="narrbox">Chưa có bản tổng hợp nào. Bản tổng hợp được tạo tự động vào sáng Thứ Ba hằng tuần.</div>'; return; }
     items.sort(function(a,b){ return (b.tuanSo||0)-(a.tuanSo||0); });

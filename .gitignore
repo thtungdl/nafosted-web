@@ -10,3 +10,5 @@ out/
 
 desktop.ini
 *.ini
+.vercel
+.env*

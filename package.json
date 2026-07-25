@@ -8,6 +8,7 @@
     "build": "next build",
     "start": "next start",
     "get-token": "node scripts/get-refresh-token.mjs",
+    "renew-token": "node --env-file=.env.local scripts/renew-drive-token.mjs",
     "sync-dashboard": "node scripts/sync-dashboard.mjs"
   },
   "dependencies": {
