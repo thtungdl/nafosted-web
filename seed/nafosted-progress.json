@@ -697,7 +697,7 @@
                 "Khánh Linh"
               ],
               "batDau": "2025-09",
-              "deadline": "2026-08",
+              "deadline": "2027-04",
               "tienDo": 5,
               "trangThai": "dangLam",
               "vongDoi": "dangLam",
@@ -738,7 +738,7 @@
                 "Khánh Linh"
               ],
               "batDau": "2025-09",
-              "deadline": "2026-08",
+              "deadline": "2027-04",
               "tienDo": 5,
               "trangThai": "dangLam",
               "vongDoi": "dangLam",
@@ -770,7 +770,7 @@
                 "Khánh Linh"
               ],
               "batDau": "2025-09",
-              "deadline": "2026-08",
+              "deadline": "2027-04",
               "tienDo": 0,
               "trangThai": "chuaBatDau",
               "vongDoi": "dangLam",
@@ -1434,6 +1434,10 @@
     }
   ],
   "nhatKy": [
+    {
+      "ngay": "2026-12-11",
+      "noiDung": "Dời hạn 4.1.1, 4.2.1, 4.3.1 từ 2026-08 sang 2027-04 theo giấy chứng nhận đạo đức 026-03.06/ĐHP-HĐĐĐ (thu số liệu 08/2026–04/2027); TS. Tùng duyệt 11/12/2026."
+    },
     {
       "ngay": "2026-12-11",
       "noiDung": "Cập nhật tiến độ thực tế 11/12/2026 theo Drive + báo cáo tuần: ND4 55→5% (chưa có số liệu in vivo trong Drive; chứng nhận đạo đức 026-03.06/ĐHP-HĐĐĐ cấp 03/08/2026, thu số liệu 08/2026–04/2027; cần xác minh với TS. Hằng, ThS. Oanh); ND5 45→41% (chiết, cột 85%; 2 chất định danh NMR 1D, 3 chất sạch chờ đo); 9.1.3 →100% (báo cáo tài chính Năm 2 nộp 18/06/2026). Chi tiết: tien-do-12-2026/de-xuat-tien-do-WBS-2026-12.md."

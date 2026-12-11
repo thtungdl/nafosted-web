@@ -345,14 +345,14 @@ window.NAFOSTED_PROGRESS = {
       mucTieu: "Đánh giá tác dụng cải thiện trí nhớ in vivo của các cây được chọn.",
       hoatDong: [
         { ma: "4.1", ten: "Mô hình né tránh thụ động (passive avoidance)", ketQua: "Báo cáo tác dụng mô hình né tránh thụ động",
-          congViec: [ { ma: "4.1.1", ten: "Thí nghiệm né tránh thụ động + thu số liệu", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["ThS. Lê Hồng Oanh", "Khánh Linh"], batDau: "2025-09", deadline: "2026-08", tienDo: 5, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "Bộ số liệu né tránh thụ động",
+          congViec: [ { ma: "4.1.1", ten: "Thí nghiệm né tránh thụ động + thu số liệu", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["ThS. Lê Hồng Oanh", "Khánh Linh"], batDau: "2025-09", deadline: "2027-04", tienDo: 5, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "Bộ số liệu né tránh thụ động",
             giaoViec: [ { ma: "4.1.1.1", ten: "Chạy lô chuột + ghi số liệu", nguoiNhan: "Khánh Linh", deadline: "2026-07", tienDo: 0, xong: false },
                         { ma: "4.1.1.2", ten: "Nhập + làm sạch số liệu", nguoiNhan: "ThS. Lê Hồng Oanh", deadline: "2026-08", tienDo: 0, xong: false } ] } ] },
         { ma: "4.2", ten: "Mô hình mê lộ chữ Y (Y-maze)", ketQua: "Báo cáo tác dụng mô hình Y-maze",
-          congViec: [ { ma: "4.2.1", ten: "Thí nghiệm Y-maze + thu số liệu", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["ThS. Lê Hồng Oanh", "Khánh Linh"], batDau: "2025-09", deadline: "2026-08", tienDo: 5, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "Bộ số liệu Y-maze",
+          congViec: [ { ma: "4.2.1", ten: "Thí nghiệm Y-maze + thu số liệu", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["ThS. Lê Hồng Oanh", "Khánh Linh"], batDau: "2025-09", deadline: "2027-04", tienDo: 5, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "Bộ số liệu Y-maze",
             giaoViec: [ { ma: "4.2.1.1", ten: "Chạy thí nghiệm Y-maze", nguoiNhan: "Khánh Linh", deadline: "2026-08", tienDo: 0, xong: false } ] } ] },
         { ma: "4.3", ten: "Định lượng AChE in vivo (mô não)", ketQua: "Số liệu hoạt độ AChE mô não toàn phần",
-          congViec: [ { ma: "4.3.1", ten: "Định lượng AChE mô não toàn phần", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["Khánh Linh"], batDau: "2025-09", deadline: "2026-08", tienDo: 0, trangThai: "chuaBatDau", vongDoi: "dangLam", uuTien: "Trung bình", ketQuaCanDat: "Số liệu AChE in vivo", giaoViec: [] } ] },
+          congViec: [ { ma: "4.3.1", ten: "Định lượng AChE mô não toàn phần", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["Khánh Linh"], batDau: "2025-09", deadline: "2027-04", tienDo: 0, trangThai: "chuaBatDau", vongDoi: "dangLam", uuTien: "Trung bình", ketQuaCanDat: "Số liệu AChE in vivo", giaoViec: [] } ] },
         { ma: "4.4", ten: "Bảo vệ tế bào HT-22 (độc glutamate)", ketQua: "Dữ liệu bảo vệ tế bào HT-22",
           congViec: [ { ma: "4.4.1", ten: "Thử bảo vệ tế bào HT-22", chuTri: "ThS. Lê Hồng Oanh", hoTro: ["Khánh Linh"], batDau: "2025-09", deadline: "2026-08", tienDo: 15, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Trung bình", ketQuaCanDat: "Dữ liệu HT-22", giaoViec: [] } ] },
         { ma: "4.5", ten: "Khóa số liệu, thống kê & báo cáo ND4", ketQua: "Báo cáo ND4 hoàn chỉnh + thống kê",
@@ -432,6 +432,7 @@ window.NAFOSTED_PROGRESS = {
 
   /* ---- Nhật ký cập nhật (append đầu mảng) ---- */
   nhatKy: [
+    { ngay: "2026-12-11", noiDung: "Dời hạn 4.1.1, 4.2.1, 4.3.1 từ 2026-08 sang 2027-04 theo giấy chứng nhận đạo đức 026-03.06/ĐHP-HĐĐĐ (thu số liệu 08/2026–04/2027); TS. Tùng duyệt 11/12/2026." },
     { ngay: "2026-12-11", noiDung: "Cập nhật tiến độ thực tế 11/12/2026 theo Drive + báo cáo tuần: ND4 55→5% (chưa có số liệu in vivo trong Drive; chứng nhận đạo đức 026-03.06/ĐHP-HĐĐĐ cấp 03/08/2026, thu số liệu 08/2026–04/2027; cần xác minh với TS. Hằng, ThS. Oanh); ND5 45→41% (chiết, cột 85%; 2 chất định danh NMR 1D, 3 chất sạch chờ đo); 9.1.3 →100% (báo cáo tài chính Năm 2 nộp 18/06/2026). Chi tiết: tien-do-12-2026/de-xuat-tien-do-WBS-2026-12.md." },
     { ngay: "2026-06-30", noiDung: "Loop AI-review đưa bản thảo JEP (ND1+ND2, mục 7.1.1) đạt 12/12 tiêu chí cấu trúc: IMRAD + 4 hình thật + Bảng 2 megatable 12 cột (điền tên giám định + voucher + IC₅₀ Sa Pa thật; sửa Đìa ùi=Alyxia balansae, Huyết đằng=Spatholobus sp.) + Supplementary S1 (PubMed 138 taxon) + 44 TLTK + so sánh Yao/Mien + bàn luận chi Stephania/alkaloid + định hướng bảo tồn qua phát triển. Xuất DOCX (megatable khổ ngang, vá lỗi footnote). Còn 27 ⏳ chờ số liệu lab/HC. Sổ artifact: _NAFOSTED.OS/.ai-review/MANIFEST.md." },
     { ngay: "2026-06-30", noiDung: "CẬP NHẬT GIAO DIỆN — áp phương án thiết kế 'B · Đường nét' (từ Claude design): chỉ thay khối <style> (bảng màu mới, shadow/ring/rad, tiêu đề khối dạng dải nền surface + thanh cam, nav bo góc, hover thẻ, focus ring nhất quán, scrollbar). GIỮ NGUYÊN 100% nội dung + JS đã làm (dual-scope Hành chính, ngày giao, badge đỏ, dual renderGS, toYMD, nowD địa phương). Sao lưu: NAFOSTED-PROGRESS.backup-pre-styleB.html." },
