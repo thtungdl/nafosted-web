@@ -27,7 +27,7 @@
    → Cập nhật: sửa Ở ĐÂY → mở lại HTML. Mỗi lần đổi: thêm 1 dòng nhatKy + đổi capNhat.
    ========================================================================== */
 window.NAFOSTED_PROGRESS = {
-  capNhat: "2026-06-30c",
+  capNhat: "2026-12-11",
   moc: { batDau: "2024-08-01", ketThuc: "2027-08-31" },
 
   meta: {
@@ -341,40 +341,40 @@ window.NAFOSTED_PROGRESS = {
           congViec: [ { ma: "3.1.1", ten: "Xây bộ tiêu chí, chấm điểm, chốt 03 cây", chuTri: "TS. Nguyễn Ngọc Hiếu", hoTro: ["TS. Phạm Hà Thanh Tùng"], batDau: "2025-01", deadline: "2025-07", tienDo: 100, trangThai: "xong", vongDoi: "nghiemThu", uuTien: "Cao", ketQuaCanDat: "Danh sách 03 cây được chọn", giaoViec: [] } ] }
       ] },
 
-    { ma: "4", code: "ND4", loai: "nc", ten: "Đánh giá cải thiện trí nhớ in vivo", han: "2026-12", tienDo: 55, trangThai: "dangLam", phuTrach: "TS. Nguyễn Thu Hằng · ThS. Lê Hồng Oanh · Khánh Linh",
+    { ma: "4", code: "ND4", loai: "nc", ten: "Đánh giá cải thiện trí nhớ in vivo", han: "2026-12", tienDo: 5, trangThai: "dangLam", phuTrach: "TS. Nguyễn Thu Hằng · ThS. Lê Hồng Oanh · Khánh Linh",
       mucTieu: "Đánh giá tác dụng cải thiện trí nhớ in vivo của các cây được chọn.",
       hoatDong: [
         { ma: "4.1", ten: "Mô hình né tránh thụ động (passive avoidance)", ketQua: "Báo cáo tác dụng mô hình né tránh thụ động",
-          congViec: [ { ma: "4.1.1", ten: "Thí nghiệm né tránh thụ động + thu số liệu", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["ThS. Lê Hồng Oanh", "Khánh Linh"], batDau: "2025-09", deadline: "2026-08", tienDo: 75, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "Bộ số liệu né tránh thụ động",
-            giaoViec: [ { ma: "4.1.1.1", ten: "Chạy lô chuột + ghi số liệu", nguoiNhan: "Khánh Linh", deadline: "2026-07", tienDo: 85, xong: false },
-                        { ma: "4.1.1.2", ten: "Nhập + làm sạch số liệu", nguoiNhan: "ThS. Lê Hồng Oanh", deadline: "2026-08", tienDo: 60, xong: false } ] } ] },
+          congViec: [ { ma: "4.1.1", ten: "Thí nghiệm né tránh thụ động + thu số liệu", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["ThS. Lê Hồng Oanh", "Khánh Linh"], batDau: "2025-09", deadline: "2027-04", tienDo: 5, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "Bộ số liệu né tránh thụ động",
+            giaoViec: [ { ma: "4.1.1.1", ten: "Chạy lô chuột + ghi số liệu", nguoiNhan: "Khánh Linh", deadline: "2026-07", tienDo: 0, xong: false },
+                        { ma: "4.1.1.2", ten: "Nhập + làm sạch số liệu", nguoiNhan: "ThS. Lê Hồng Oanh", deadline: "2026-08", tienDo: 0, xong: false } ] } ] },
         { ma: "4.2", ten: "Mô hình mê lộ chữ Y (Y-maze)", ketQua: "Báo cáo tác dụng mô hình Y-maze",
-          congViec: [ { ma: "4.2.1", ten: "Thí nghiệm Y-maze + thu số liệu", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["ThS. Lê Hồng Oanh", "Khánh Linh"], batDau: "2025-09", deadline: "2026-08", tienDo: 70, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "Bộ số liệu Y-maze",
-            giaoViec: [ { ma: "4.2.1.1", ten: "Chạy thí nghiệm Y-maze", nguoiNhan: "Khánh Linh", deadline: "2026-08", tienDo: 70, xong: false } ] } ] },
+          congViec: [ { ma: "4.2.1", ten: "Thí nghiệm Y-maze + thu số liệu", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["ThS. Lê Hồng Oanh", "Khánh Linh"], batDau: "2025-09", deadline: "2027-04", tienDo: 5, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "Bộ số liệu Y-maze",
+            giaoViec: [ { ma: "4.2.1.1", ten: "Chạy thí nghiệm Y-maze", nguoiNhan: "Khánh Linh", deadline: "2026-08", tienDo: 0, xong: false } ] } ] },
         { ma: "4.3", ten: "Định lượng AChE in vivo (mô não)", ketQua: "Số liệu hoạt độ AChE mô não toàn phần",
-          congViec: [ { ma: "4.3.1", ten: "Định lượng AChE mô não toàn phần", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["Khánh Linh"], batDau: "2025-09", deadline: "2026-08", tienDo: 40, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Trung bình", ketQuaCanDat: "Số liệu AChE in vivo", giaoViec: [] } ] },
+          congViec: [ { ma: "4.3.1", ten: "Định lượng AChE mô não toàn phần", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["Khánh Linh"], batDau: "2025-09", deadline: "2027-04", tienDo: 0, trangThai: "chuaBatDau", vongDoi: "dangLam", uuTien: "Trung bình", ketQuaCanDat: "Số liệu AChE in vivo", giaoViec: [] } ] },
         { ma: "4.4", ten: "Bảo vệ tế bào HT-22 (độc glutamate)", ketQua: "Dữ liệu bảo vệ tế bào HT-22",
-          congViec: [ { ma: "4.4.1", ten: "Thử bảo vệ tế bào HT-22", chuTri: "ThS. Lê Hồng Oanh", hoTro: ["Khánh Linh"], batDau: "2025-09", deadline: "2026-08", tienDo: 35, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Trung bình", ketQuaCanDat: "Dữ liệu HT-22", giaoViec: [] } ] },
+          congViec: [ { ma: "4.4.1", ten: "Thử bảo vệ tế bào HT-22", chuTri: "ThS. Lê Hồng Oanh", hoTro: ["Khánh Linh"], batDau: "2025-09", deadline: "2026-08", tienDo: 15, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Trung bình", ketQuaCanDat: "Dữ liệu HT-22", giaoViec: [] } ] },
         { ma: "4.5", ten: "Khóa số liệu, thống kê & báo cáo ND4", ketQua: "Báo cáo ND4 hoàn chỉnh + thống kê",
-          congViec: [ { ma: "4.5.1", ten: "Khóa số liệu + xử lý thống kê + viết báo cáo ND4", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["Khánh Linh", "ThS. Lê Hồng Oanh"], batDau: "2026-07", deadline: "2026-12", tienDo: 20, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "Báo cáo ND4 + bộ số liệu thống kê",
-            giaoViec: [ { ma: "4.5.1.1", ten: "Tổng hợp + thống kê (ANOVA/Tukey)", nguoiNhan: "Khánh Linh", deadline: "2026-09", tienDo: 30, xong: false },
-                        { ma: "4.5.1.2", ten: "Viết báo cáo nội dung ND4", nguoiNhan: "TS. Nguyễn Thu Hằng", deadline: "2026-12", tienDo: 10, xong: false } ] } ] }
+          congViec: [ { ma: "4.5.1", ten: "Khóa số liệu + xử lý thống kê + viết báo cáo ND4", chuTri: "TS. Nguyễn Thu Hằng", hoTro: ["Khánh Linh", "ThS. Lê Hồng Oanh"], batDau: "2026-07", deadline: "2026-12", tienDo: 0, trangThai: "chuaBatDau", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "Báo cáo ND4 + bộ số liệu thống kê",
+            giaoViec: [ { ma: "4.5.1.1", ten: "Tổng hợp + thống kê (ANOVA/Tukey)", nguoiNhan: "Khánh Linh", deadline: "2026-09", tienDo: 0, xong: false },
+                        { ma: "4.5.1.2", ten: "Viết báo cáo nội dung ND4", nguoiNhan: "TS. Nguyễn Thu Hằng", deadline: "2026-12", tienDo: 0, xong: false } ] } ] }
       ] },
 
-    { ma: "5", code: "ND5", loai: "nc", ten: "Hóa thực vật: phân lập & xác định cấu trúc", han: "2027-03", tienDo: 45, trangThai: "dangLam", phuTrach: "TS. Nguyễn Ngọc Hiếu · TS. Vũ Văn Tuấn · Khánh Mai · HV Phạm Thị Xuân Quỳnh",
+    { ma: "5", code: "ND5", loai: "nc", ten: "Hóa thực vật: phân lập & xác định cấu trúc", han: "2027-03", tienDo: 41, trangThai: "dangLam", phuTrach: "TS. Nguyễn Ngọc Hiếu · TS. Vũ Văn Tuấn · Khánh Mai · HV Phạm Thị Xuân Quỳnh",
       mucTieu: "Phân lập & xác định cấu trúc 10–15 hợp chất/dược liệu bằng NMR + MS (đường găng).",
       hoatDong: [
         { ma: "5.1", ten: "Chiết, phân đoạn, chạy cột", ketQua: "Các phân đoạn (HAU_R*, HAU_TL*) đã làm giàu",
-          congViec: [ { ma: "5.1.1", ten: "Chiết + phân đoạn + chạy cột 2 cây còn lại", chuTri: "TS. Vũ Văn Tuấn", hoTro: ["Khánh Mai"], batDau: "2026-07", deadline: "2026-11", tienDo: 55, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "Các phân đoạn sạch",
-            giaoViec: [ { ma: "5.1.1.1", ten: "Chạy cột phân đoạn rễ (HAU_R*)", nguoiNhan: "Khánh Mai", deadline: "2026-10", tienDo: 60, xong: false } ] } ] },
+          congViec: [ { ma: "5.1.1", ten: "Chiết + phân đoạn + chạy cột 2 cây còn lại", chuTri: "TS. Vũ Văn Tuấn", hoTro: ["Khánh Mai"], batDau: "2026-07", deadline: "2026-11", tienDo: 85, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "Các phân đoạn sạch",
+            giaoViec: [ { ma: "5.1.1.1", ten: "Chạy cột phân đoạn rễ (HAU_R*)", nguoiNhan: "Khánh Mai", deadline: "2026-10", tienDo: 90, xong: false } ] } ] },
         { ma: "5.2", ten: "Phân lập hợp chất", ketQua: "Các đơn chất phân lập (oxostephanin, crebanine…)",
-          congViec: [ { ma: "5.2.1", ten: "Phân lập đơn chất từ các phân đoạn", chuTri: "Khánh Mai", hoTro: ["HV Phạm Thị Xuân Quỳnh"], batDau: "2026-08", deadline: "2026-12", tienDo: 40, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "≥10 đơn chất/dược liệu", giaoViec: [] } ] },
+          congViec: [ { ma: "5.2.1", ten: "Phân lập đơn chất từ các phân đoạn", chuTri: "Khánh Mai", hoTro: ["HV Phạm Thị Xuân Quỳnh"], batDau: "2026-08", deadline: "2026-12", tienDo: 35, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Cao", ketQuaCanDat: "≥10 đơn chất/dược liệu", giaoViec: [] } ] },
         { ma: "5.3", ten: "Xác định cấu trúc (NMR/MS)", ketQua: "Bộ phổ + cấu trúc 10–15 chất/dược liệu",
-          congViec: [ { ma: "5.3.1", ten: "Đo & biện giải phổ NMR/MS xác định cấu trúc", chuTri: "TS. Nguyễn Ngọc Hiếu", hoTro: ["Khánh Mai"], batDau: "2026-10", deadline: "2027-02", tienDo: 10, trangThai: "dangLam", vongDoi: "nhan", uuTien: "Cao", ketQuaCanDat: "Cấu trúc 10–15 chất có phổ đầy đủ",
-            giaoViec: [ { ma: "5.3.1.1", ten: "Đo phổ NMR (HAU)", nguoiNhan: "Khánh Mai", deadline: "2026-12", tienDo: 15, xong: false },
-                        { ma: "5.3.1.2", ten: "Biện giải cấu trúc + đối chiếu TLTK", nguoiNhan: "TS. Nguyễn Ngọc Hiếu", deadline: "2027-02", tienDo: 5, xong: false } ] } ] },
+          congViec: [ { ma: "5.3.1", ten: "Đo & biện giải phổ NMR/MS xác định cấu trúc", chuTri: "TS. Nguyễn Ngọc Hiếu", hoTro: ["Khánh Mai"], batDau: "2026-10", deadline: "2027-02", tienDo: 20, trangThai: "dangLam", vongDoi: "nhan", uuTien: "Cao", ketQuaCanDat: "Cấu trúc 10–15 chất có phổ đầy đủ",
+            giaoViec: [ { ma: "5.3.1.1", ten: "Đo phổ NMR (HAU)", nguoiNhan: "Khánh Mai", deadline: "2026-12", tienDo: 35, xong: false },
+                        { ma: "5.3.1.2", ten: "Biện giải cấu trúc + đối chiếu TLTK", nguoiNhan: "TS. Nguyễn Ngọc Hiếu", deadline: "2027-02", tienDo: 15, xong: false } ] } ] },
         { ma: "5.4", ten: "Dựng CSDL hợp chất", ketQua: "CSDL hợp chất phân lập",
-          congViec: [ { ma: "5.4.1", ten: "Số hóa phổ + cấu trúc vào CSDL", chuTri: "Khánh Mai", hoTro: ["ThS. Lê Thiên Kim"], batDau: "2027-01", deadline: "2027-03", tienDo: 0, trangThai: "chuaBatDau", vongDoi: "giao", uuTien: "Trung bình", ketQuaCanDat: "CSDL hợp chất", giaoViec: [] } ] }
+          congViec: [ { ma: "5.4.1", ten: "Số hóa phổ + cấu trúc vào CSDL", chuTri: "Khánh Mai", hoTro: ["ThS. Lê Thiên Kim"], batDau: "2027-01", deadline: "2027-03", tienDo: 25, trangThai: "dangLam", vongDoi: "giao", uuTien: "Trung bình", ketQuaCanDat: "CSDL hợp chất", giaoViec: [] } ] }
       ] },
 
     { ma: "6", code: "ND6", loai: "nc", ten: "Xây dựng hồ sơ tiêu chuẩn các cây được chọn", han: "2027-07", tienDo: 0, trangThai: "chuaBatDau", phuTrach: "TS. Vũ Văn Tuấn · TS. Nguyễn Ngọc Hiếu · Khánh Mai",
@@ -415,14 +415,14 @@ window.NAFOSTED_PROGRESS = {
                         { ma: "8.2.1.2", ten: "Tối ưu quy trình chiết/làm giàu nhựa D101", nguoiNhan: "HV Bùi Trà My", deadline: "2026-10", tienDo: 15, xong: false } ] } ] }
       ] },
 
-    { ma: "9", code: "Tài chính & QL", loai: "tc", ten: "Tài chính & Quản lý đề tài", han: "2027-08", tienDo: 55, trangThai: "dangLam", phuTrach: "TS. Phạm Hà Thanh Tùng",
+    { ma: "9", code: "Tài chính & QL", loai: "tc", ten: "Tài chính & Quản lý đề tài", han: "2027-08", tienDo: 62, trangThai: "dangLam", phuTrach: "TS. Phạm Hà Thanh Tùng",
       mucTieu: "Giải ngân khoán từng phần đúng tiến độ; quyết toán & nghiệm thu đề tài 2027.",
       hoatDong: [
         { ma: "9.1", ten: "Giải ngân & quyết toán theo năm", ketQua: "Hồ sơ giải ngân/quyết toán N1–N3",
           congViec: [ { ma: "9.1.1", ten: "Tạm ứng N1 + chỉ định thầu hóa chất (Minh Việt–3B6)", loai: "tc", chuTri: "TS. Phạm Hà Thanh Tùng", hoTro: [], batDau: "2025-04", deadline: "2025-08", tienDo: 100, trangThai: "xong", vongDoi: "nghiemThu", uuTien: "Trung bình", ketQuaCanDat: "Tạm ứng + thầu hoàn tất", giaoViec: [] },
                        { ma: "9.1.2", ten: "Quyết toán tài chính Năm 1", loai: "tc", chuTri: "TS. Phạm Hà Thanh Tùng", hoTro: [], batDau: "2025-08", deadline: "2025-10", tienDo: 100, trangThai: "xong", vongDoi: "nghiemThu", uuTien: "Trung bình", ketQuaCanDat: "Quyết toán N1 duyệt", giaoViec: [] },
-                       { ma: "9.1.3", ten: "Báo cáo tài chính & quyết toán Năm 2", loai: "tc", chuTri: "TS. Phạm Hà Thanh Tùng", hoTro: [], batDau: "2026-05", deadline: "2026-09", tienDo: 60, trangThai: "dangLam", vongDoi: "dangLam", uuTien: "Trung bình", ketQuaCanDat: "Quyết toán N2 nộp Quỹ",
-                         giaoViec: [ { ma: "9.1.3.1", ten: "Tập hợp chứng từ + lập báo cáo tài chính N2", nguoiNhan: "TS. Phạm Hà Thanh Tùng", deadline: "2026-09", tienDo: 60, xong: false } ] },
+                       { ma: "9.1.3", ten: "Báo cáo tài chính & quyết toán Năm 2", loai: "tc", chuTri: "TS. Phạm Hà Thanh Tùng", hoTro: [], batDau: "2026-05", deadline: "2026-09", tienDo: 100, trangThai: "xong", vongDoi: "dangLam", uuTien: "Trung bình", ketQuaCanDat: "Quyết toán N2 nộp Quỹ",
+                         giaoViec: [ { ma: "9.1.3.1", ten: "Tập hợp chứng từ + lập báo cáo tài chính N2", nguoiNhan: "TS. Phạm Hà Thanh Tùng", deadline: "2026-09", tienDo: 100, xong: true } ] },
                        { ma: "9.1.4", ten: "Tạm ứng N3 + mua sắm NVL bổ sung", loai: "tc", chuTri: "TS. Phạm Hà Thanh Tùng", hoTro: [], batDau: "2026-09", deadline: "2026-12", tienDo: 0, trangThai: "chuaBatDau", vongDoi: "giao", uuTien: "Trung bình", ketQuaCanDat: "Tạm ứng N3 + NVL", giaoViec: [] } ] },
         { ma: "9.2", ten: "Nghiệm thu đề tài 2027", ketQua: "Hồ sơ nghiệm thu + quyết toán cuối",
           congViec: [ { ma: "9.2.1", ten: "Quyết toán cuối + hồ sơ tài chính nghiệm thu", loai: "tc", chuTri: "TS. Phạm Hà Thanh Tùng", hoTro: ["Khánh Linh"], batDau: "2027-06", deadline: "2027-08", tienDo: 0, trangThai: "chuaBatDau", vongDoi: "giao", uuTien: "Cao", ketQuaCanDat: "Hồ sơ tài chính nghiệm thu", giaoViec: [] },
@@ -432,6 +432,8 @@ window.NAFOSTED_PROGRESS = {
 
   /* ---- Nhật ký cập nhật (append đầu mảng) ---- */
   nhatKy: [
+    { ngay: "2026-12-11", noiDung: "Dời hạn 4.1.1, 4.2.1, 4.3.1 từ 2026-08 sang 2027-04 theo giấy chứng nhận đạo đức 026-03.06/ĐHP-HĐĐĐ (thu số liệu 08/2026–04/2027); TS. Tùng duyệt 11/12/2026." },
+    { ngay: "2026-12-11", noiDung: "Cập nhật tiến độ thực tế 11/12/2026 theo Drive + báo cáo tuần: ND4 55→5% (chưa có số liệu in vivo trong Drive; chứng nhận đạo đức 026-03.06/ĐHP-HĐĐĐ cấp 03/08/2026, thu số liệu 08/2026–04/2027; cần xác minh với TS. Hằng, ThS. Oanh); ND5 45→41% (chiết, cột 85%; 2 chất định danh NMR 1D, 3 chất sạch chờ đo); 9.1.3 →100% (báo cáo tài chính Năm 2 nộp 18/06/2026). Chi tiết: tien-do-12-2026/de-xuat-tien-do-WBS-2026-12.md." },
     { ngay: "2026-06-30", noiDung: "Loop AI-review đưa bản thảo JEP (ND1+ND2, mục 7.1.1) đạt 12/12 tiêu chí cấu trúc: IMRAD + 4 hình thật + Bảng 2 megatable 12 cột (điền tên giám định + voucher + IC₅₀ Sa Pa thật; sửa Đìa ùi=Alyxia balansae, Huyết đằng=Spatholobus sp.) + Supplementary S1 (PubMed 138 taxon) + 44 TLTK + so sánh Yao/Mien + bàn luận chi Stephania/alkaloid + định hướng bảo tồn qua phát triển. Xuất DOCX (megatable khổ ngang, vá lỗi footnote). Còn 27 ⏳ chờ số liệu lab/HC. Sổ artifact: _NAFOSTED.OS/.ai-review/MANIFEST.md." },
     { ngay: "2026-06-30", noiDung: "CẬP NHẬT GIAO DIỆN — áp phương án thiết kế 'B · Đường nét' (từ Claude design): chỉ thay khối <style> (bảng màu mới, shadow/ring/rad, tiêu đề khối dạng dải nền surface + thanh cam, nav bo góc, hover thẻ, focus ring nhất quán, scrollbar). GIỮ NGUYÊN 100% nội dung + JS đã làm (dual-scope Hành chính, ngày giao, badge đỏ, dual renderGS, toYMD, nowD địa phương). Sao lưu: NAFOSTED-PROGRESS.backup-pre-styleB.html." },
     { ngay: "2026-06-30", noiDung: "GIAO VIỆC CHO NHÓM HÀNH CHÍNH (song song Chuyên môn): engine giao việc nay 2 phạm vi theo loai công việc — Chuyên môn (nc/cb/dt: ND1–6, Công bố, Đào tạo) · Hành chính (tc/ql: Tài chính & QL mục 9). Thêm 2 tab '📋 Giao việc' + '👤 Tiến độ cá nhân' trong nhóm Hành chính (đủ tạo phiếu, giám sát tuần, chờ duyệt, theo dõi cá nhân, đã hoàn thành — lọc riêng theo phạm vi). Bổ sung trường NGÀY GIAO VIỆC (mặc định hôm nay) + deadline (auto-fill từ WBS, chuẩn hóa YYYY-MM-DD) — hiện trên thẻ + phiếu in + xuất JSON. Thêm BADGE SỐ ĐỎ trên nút nhóm Chuyên môn/Hành chính = số công việc chậm tiến độ cần thúc đẩy (quá hạn / chậm kỳ vọng >15%). Sửa nowD dùng ngày địa phương." },

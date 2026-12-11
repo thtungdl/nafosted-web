@@ -1,5 +1,5 @@
 {
-  "capNhat": "2026-06-29m",
+  "capNhat": "2026-12-11",
   "moc": {
     "batDau": "2024-08-01",
     "ketThuc": "2027-08-31"
@@ -678,7 +678,7 @@
       "loai": "nc",
       "ten": "Đánh giá cải thiện trí nhớ in vivo",
       "han": "2026-12",
-      "tienDo": 55,
+      "tienDo": 5,
       "trangThai": "dangLam",
       "phuTrach": "TS. Nguyễn Thu Hằng · ThS. Lê Hồng Oanh · Khánh Linh",
       "mucTieu": "Đánh giá tác dụng cải thiện trí nhớ in vivo của các cây được chọn.",
@@ -697,8 +697,8 @@
                 "Khánh Linh"
               ],
               "batDau": "2025-09",
-              "deadline": "2026-08",
-              "tienDo": 75,
+              "deadline": "2027-04",
+              "tienDo": 5,
               "trangThai": "dangLam",
               "vongDoi": "dangLam",
               "uuTien": "Cao",
@@ -709,7 +709,7 @@
                   "ten": "Chạy lô chuột + ghi số liệu",
                   "nguoiNhan": "Khánh Linh",
                   "deadline": "2026-07",
-                  "tienDo": 85,
+                  "tienDo": 0,
                   "xong": false
                 },
                 {
@@ -717,7 +717,7 @@
                   "ten": "Nhập + làm sạch số liệu",
                   "nguoiNhan": "ThS. Lê Hồng Oanh",
                   "deadline": "2026-08",
-                  "tienDo": 60,
+                  "tienDo": 0,
                   "xong": false
                 }
               ]
@@ -738,8 +738,8 @@
                 "Khánh Linh"
               ],
               "batDau": "2025-09",
-              "deadline": "2026-08",
-              "tienDo": 70,
+              "deadline": "2027-04",
+              "tienDo": 5,
               "trangThai": "dangLam",
               "vongDoi": "dangLam",
               "uuTien": "Cao",
@@ -750,7 +750,7 @@
                   "ten": "Chạy thí nghiệm Y-maze",
                   "nguoiNhan": "Khánh Linh",
                   "deadline": "2026-08",
-                  "tienDo": 70,
+                  "tienDo": 0,
                   "xong": false
                 }
               ]
@@ -770,9 +770,9 @@
                 "Khánh Linh"
               ],
               "batDau": "2025-09",
-              "deadline": "2026-08",
-              "tienDo": 40,
-              "trangThai": "dangLam",
+              "deadline": "2027-04",
+              "tienDo": 0,
+              "trangThai": "chuaBatDau",
               "vongDoi": "dangLam",
               "uuTien": "Trung bình",
               "ketQuaCanDat": "Số liệu AChE in vivo",
@@ -794,7 +794,7 @@
               ],
               "batDau": "2025-09",
               "deadline": "2026-08",
-              "tienDo": 35,
+              "tienDo": 15,
               "trangThai": "dangLam",
               "vongDoi": "dangLam",
               "uuTien": "Trung bình",
@@ -818,8 +818,8 @@
               ],
               "batDau": "2026-07",
               "deadline": "2026-12",
-              "tienDo": 20,
-              "trangThai": "dangLam",
+              "tienDo": 0,
+              "trangThai": "chuaBatDau",
               "vongDoi": "dangLam",
               "uuTien": "Cao",
               "ketQuaCanDat": "Báo cáo ND4 + bộ số liệu thống kê",
@@ -829,7 +829,7 @@
                   "ten": "Tổng hợp + thống kê (ANOVA/Tukey)",
                   "nguoiNhan": "Khánh Linh",
                   "deadline": "2026-09",
-                  "tienDo": 30,
+                  "tienDo": 0,
                   "xong": false
                 },
                 {
@@ -837,7 +837,7 @@
                   "ten": "Viết báo cáo nội dung ND4",
                   "nguoiNhan": "TS. Nguyễn Thu Hằng",
                   "deadline": "2026-12",
-                  "tienDo": 10,
+                  "tienDo": 0,
                   "xong": false
                 }
               ]
@@ -852,7 +852,7 @@
       "loai": "nc",
       "ten": "Hóa thực vật: phân lập & xác định cấu trúc",
       "han": "2027-03",
-      "tienDo": 45,
+      "tienDo": 41,
       "trangThai": "dangLam",
       "phuTrach": "TS. Nguyễn Ngọc Hiếu · TS. Vũ Văn Tuấn · Khánh Mai · HV Quỳnh",
       "mucTieu": "Phân lập & xác định cấu trúc 10–15 hợp chất/dược liệu bằng NMR + MS (đường găng).",
@@ -871,7 +871,7 @@
               ],
               "batDau": "2026-07",
               "deadline": "2026-11",
-              "tienDo": 55,
+              "tienDo": 85,
               "trangThai": "dangLam",
               "vongDoi": "dangLam",
               "uuTien": "Cao",
@@ -882,7 +882,7 @@
                   "ten": "Chạy cột phân đoạn rễ (HAU_R*)",
                   "nguoiNhan": "Khánh Mai",
                   "deadline": "2026-10",
-                  "tienDo": 60,
+                  "tienDo": 90,
                   "xong": false
                 }
               ]
@@ -903,7 +903,7 @@
               ],
               "batDau": "2026-08",
               "deadline": "2026-12",
-              "tienDo": 40,
+              "tienDo": 35,
               "trangThai": "dangLam",
               "vongDoi": "dangLam",
               "uuTien": "Cao",
@@ -926,7 +926,7 @@
               ],
               "batDau": "2026-10",
               "deadline": "2027-02",
-              "tienDo": 10,
+              "tienDo": 20,
               "trangThai": "dangLam",
               "vongDoi": "nhan",
               "uuTien": "Cao",
@@ -937,7 +937,7 @@
                   "ten": "Đo phổ NMR (HAU)",
                   "nguoiNhan": "Khánh Mai",
                   "deadline": "2026-12",
-                  "tienDo": 15,
+                  "tienDo": 35,
                   "xong": false
                 },
                 {
@@ -945,7 +945,7 @@
                   "ten": "Biện giải cấu trúc + đối chiếu TLTK",
                   "nguoiNhan": "TS. Nguyễn Ngọc Hiếu",
                   "deadline": "2027-02",
-                  "tienDo": 5,
+                  "tienDo": 15,
                   "xong": false
                 }
               ]
@@ -966,8 +966,8 @@
               ],
               "batDau": "2027-01",
               "deadline": "2027-03",
-              "tienDo": 0,
-              "trangThai": "chuaBatDau",
+              "tienDo": 25,
+              "trangThai": "dangLam",
               "vongDoi": "giao",
               "uuTien": "Trung bình",
               "ketQuaCanDat": "CSDL hợp chất",
@@ -1299,7 +1299,7 @@
       "loai": "tc",
       "ten": "Tài chính & Quản lý đề tài",
       "han": "2027-08",
-      "tienDo": 55,
+      "tienDo": 62,
       "trangThai": "dangLam",
       "phuTrach": "TS. Tùng · Kế toán",
       "mucTieu": "Giải ngân khoán từng phần đúng tiến độ; quyết toán & nghiệm thu đề tài 2027.",
@@ -1353,8 +1353,8 @@
               ],
               "batDau": "2026-05",
               "deadline": "2026-09",
-              "tienDo": 60,
-              "trangThai": "dangLam",
+              "tienDo": 100,
+              "trangThai": "xong",
               "vongDoi": "dangLam",
               "uuTien": "Trung bình",
               "ketQuaCanDat": "Quyết toán N2 nộp Quỹ",
@@ -1364,8 +1364,8 @@
                   "ten": "Tập hợp chứng từ + lập báo cáo tài chính N2",
                   "nguoiNhan": "Kế toán",
                   "deadline": "2026-09",
-                  "tienDo": 60,
-                  "xong": false
+                  "tienDo": 100,
+                  "xong": true
                 }
               ]
             },
@@ -1434,6 +1434,14 @@
     }
   ],
   "nhatKy": [
+    {
+      "ngay": "2026-12-11",
+      "noiDung": "Dời hạn 4.1.1, 4.2.1, 4.3.1 từ 2026-08 sang 2027-04 theo giấy chứng nhận đạo đức 026-03.06/ĐHP-HĐĐĐ (thu số liệu 08/2026–04/2027); TS. Tùng duyệt 11/12/2026."
+    },
+    {
+      "ngay": "2026-12-11",
+      "noiDung": "Cập nhật tiến độ thực tế 11/12/2026 theo Drive + báo cáo tuần: ND4 55→5% (chưa có số liệu in vivo trong Drive; chứng nhận đạo đức 026-03.06/ĐHP-HĐĐĐ cấp 03/08/2026, thu số liệu 08/2026–04/2027; cần xác minh với TS. Hằng, ThS. Oanh); ND5 45→41% (chiết, cột 85%; 2 chất định danh NMR 1D, 3 chất sạch chờ đo); 9.1.3 →100% (báo cáo tài chính Năm 2 nộp 18/06/2026). Chi tiết: tien-do-12-2026/de-xuat-tien-do-WBS-2026-12.md."
+    },
     {
       "ngay": "2026-06-29",
       "noiDung": "Bổ sung phương án đồng bộ công qua VERCEL + Drive API: dashboard tự nhận biết chạy hosted (https) → đọc/ghi công qua /api/cong (đăng nhập Google, realtime, ghi nhận người sửa) thay localStorage/Apps Script. Khung web-progress thêm lib getCong/saveCong, app/api/cong, NAFOSTED_FOLDER_ID, script sync-dashboard → public/. MỘT dashboard chạy cả file:// (offline) lẫn Vercel."
