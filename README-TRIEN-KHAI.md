@@ -111,3 +111,12 @@ Toàn bộ quản lý (giao việc, theo dõi tiến độ, tính công, SOP th�
 4. **Duyệt (HITL) trong tab Giao việc:** người nhận nộp kết quả + minh chứng → vào hàng "chờ CNĐT duyệt" → anh Tùng bấm Đạt/Chưa đạt ngay trên Dashboard.
 
 (Lịch sử: từng có trang `/submit` + `/api/submit` ghi vào `_submissions/` riêng — đã gỡ bỏ 2026-07-02 vì trùng lặp với tab Giao việc trên Dashboard.)
+
+## Bản thảo P1 (JEP) trên web: `/manuscript`
+
+- Chỉ người đã đăng nhập xem được (middleware + kiểm tra trong route). Đặt `MANUSCRIPT_VIEWERS` (email, phân cách dấu phẩy) để giới hạn thêm: khi đó chỉ admin và người trong danh sách xem được.
+- File bản thảo KHÔNG đưa vào repo (repo GitHub đang công khai; bản thảo chưa công bố). Route đọc file từ Drive:
+  - mặc định tìm `nafosted-manuscript-jep.html` trong thư mục `NAFOSTED_FOLDER_ID` (`4. Nafosted/4. Quản lý tiến độ/`);
+  - hoặc đặt `MANUSCRIPT_FILE_ID` (id file Drive) / `MANUSCRIPT_FILE_NAME` (tên khác).
+- Cập nhật bản thảo: build lại ở `jep-12-2026/manuscript-src/` (`python3 build_manuscript.py ..`), chép `manuscript.html` đè lên file trên Drive. Không cần deploy lại; server nhận bản mới theo `modifiedTime`.
+- Server tách 2 khối base64 thành `/manuscript/ms` (fulltext) và `/manuscript/slides` (slide), mỗi phần dưới 4,5 MB (giới hạn phản hồi hàm Vercel). Phản hồi gắn `noindex`, `no-store`.

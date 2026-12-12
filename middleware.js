@@ -1,4 +1,4 @@
-// Bắt buộc đăng nhập cho dashboard và API dữ liệu.
+// Bắt buộc đăng nhập cho dashboard, bản thảo (/manuscript) và API dữ liệu.
 // Tự giải mã JWT thay vì dùng thẳng next-auth/middleware: cookie phiên cũ không giải mã được
 // (vd. sau khi đổi NEXTAUTH_SECRET, hoặc cookie hỏng) từng khiến middleware ném lỗi 500 thay vì
 // coi là "chưa đăng nhập" — API dashboard gọi lên vì vậy lưu Drive thất bại âm thầm, trong khi
@@ -24,5 +24,5 @@ export async function middleware(req) {
 }
 
 export const config = {
-  matcher: ["/dashboard", "/dashboard/:path*", "/api/cong", "/api/store", "/api/upload", "/api/export-sop"],
+  matcher: ["/dashboard", "/dashboard/:path*", "/manuscript", "/manuscript/:path*", "/api/cong", "/api/store", "/api/upload", "/api/export-sop"],
 };
