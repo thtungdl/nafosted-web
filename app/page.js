@@ -22,6 +22,7 @@ function Home() {
           <p>Xin chào <b>{session.user.name}</b> ({session.user.email}){session.user.isAdmin ? " · admin" : ""}</p>
           <div style={{ margin: "14px 0" }}>
             <a href="/dashboard" style={{ ...btn, background: "#F26522", display: "block", textAlign: "center" }}>📊 Vào Dashboard</a>
+            <a href="/manuscript" style={{ ...btn, display: "block", textAlign: "center", marginTop: 10 }}>📄 Bản thảo P1 (JEP)</a>
           </div>
           <button style={{ ...btn, background: "#8a93a8" }} onClick={() => signOut()}>Đăng xuất</button>
         </div>

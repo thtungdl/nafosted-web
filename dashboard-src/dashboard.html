@@ -507,6 +507,11 @@
   header::before,header::after{content:none}
   header .wrap{padding:0 36px}
   header h1{font-size:1.85rem;font-weight:800;letter-spacing:-.02em;color:var(--navy)}
+  .page-tabs{display:inline-flex;gap:2px;padding:3px;margin:0 0 16px;border:1px solid var(--line,#d8dde3);border-radius:10px;background:rgba(127,127,127,.06)}
+  .page-tabs a{padding:6px 16px;border-radius:7px;font-size:.88rem;font-weight:600;color:var(--muted,#5d667d);text-decoration:none}
+  header .page-tabs a:hover{text-decoration:none;color:var(--navy,#223771);background:rgba(127,127,127,.1)}
+  .page-tabs a.on{background:var(--navy,#223771);color:#fff}
+  header .page-tabs a.on:hover{color:#fff;background:var(--navy,#223771)}
   header .sub{color:var(--muted);opacity:1;font-size:.88rem}
   header a{color:var(--ink);text-decoration:none}
   header a:hover{text-decoration:underline}
@@ -703,6 +708,9 @@
 </script>
 <header>
   <div class="wrap">
+    <!-- Tab cấp trang: Dashboard | Manuscript (chỉ hiện khi chạy trên web; Manuscript = /manuscript sau đăng nhập) -->
+    <nav class="page-tabs" id="page-tabs" aria-label="Trang"><a class="on" href="/dashboard" aria-current="page">Dashboard</a><a href="/manuscript">Manuscript</a></nav>
+    <script>if(!/^https?:$/.test(location.protocol)){var _pt=document.getElementById('page-tabs');if(_pt)_pt.style.display='none';}</script>
     <h1 id="h-ten">Tiến độ đề tài</h1>
     <div class="sub" id="h-sub"></div>
     <div class="hero">
@@ -730,6 +738,7 @@
     <button class="tabbtn subbtn" data-tab="tiendoCN">Tiến độ cá nhân</button>
     <button class="tabbtn subbtn" data-tab="baocaotuan">Báo cáo tuần</button>
     <button class="tabbtn subbtn" data-tab="tonghopbc">Tổng hợp báo cáo</button>
+    <button class="tabbtn subbtn" data-tab="banthao">Bản thảo P1 (JEP)</button>
   </div>
   <div class="tabnav sub-tabnav hide" id="subnav-sop">
     <button class="tabbtn subbtn sopviewbtn active" data-sopview="sop">SOP</button>
@@ -991,6 +1000,15 @@
     </section>
 
   </div><!-- /tab-baocaotuan -->
+
+  <!-- Bản thảo P1 (JEP): nội dung phục vụ từ /manuscript (đọc Drive, sau đăng nhập), không nằm trong repo công khai -->
+  <div id="tab-banthao" class="tabpane hide">
+    <section class="block">
+      <h2>Bản thảo P1 · Journal of Ethnopharmacology</h2>
+      <div class="narrbox" style="margin-bottom:12px">Bản thảo chưa công bố, chỉ dùng nội bộ, không chia sẻ ra ngoài. Hai tab: Manuscript (toàn văn) và Slides. <a href="/manuscript" target="_blank" rel="noopener">Mở toàn màn hình</a></div>
+      <iframe id="banthao-frame" title="Bản thảo P1 JEP" style="display:block;width:100%;height:calc(100vh - 170px);min-height:520px;border:1px solid #d8dde3;border-radius:10px;background:#fff"></iframe>
+    </section>
+  </div><!-- /tab-banthao -->
 
   <div id="tab-tonghopbc" class="tabpane hide">
     <section class="block">
@@ -1966,7 +1984,7 @@
   }).join("");
 
   /* ---------- Chuyển tab 2 cấp (Nhóm + Sub) ---------- */
-  var ALL_PANES=["tongquan","trienkhai","giaoviec","tiendoCN","baocaotuan","tonghopbc","tinhcong","sopdata","giaoviecHC","tiendoCNHC","hosothutu","taichinhtongho","admin"];
+  var ALL_PANES=["tongquan","trienkhai","giaoviec","tiendoCN","baocaotuan","tonghopbc","banthao","tinhcong","sopdata","giaoviecHC","tiendoCNHC","hosothutu","taichinhtongho","admin"];
   var activeGroup="chuyenmon";
   var activeSub={chuyenmon:"tongquan",hanhchinh:"giaoviecHC",sop:"sopdata",tinhcong:"tinhcong",admin:"admin"};
   function showPane(id){ALL_PANES.forEach(function(p){var e=document.getElementById("tab-"+p);if(e)e.classList.toggle("hide",p!==id);});}
@@ -1982,6 +2000,7 @@
     {key:"giaoviec",grp:"chuyenmon",label:"Giao việc (chuyên môn)"},
     {key:"tiendoCN",grp:"chuyenmon",label:"Tiến độ cá nhân (chuyên môn)"},
     {key:"baocaotuan",grp:"chuyenmon",label:"Báo cáo tuần"},
+    {key:"banthao",grp:"chuyenmon",label:"Bản thảo P1 (JEP)"},
     {key:"sopdata",grp:"sop",label:"SOP & Thực nghiệm"},
     {key:"giaoviecHC",grp:"hanhchinh",label:"Giao việc (hành chính)"},
     {key:"tiendoCNHC",grp:"hanhchinh",label:"Tiến độ cá nhân (hành chính)"},
@@ -4806,6 +4825,19 @@
     var b=document.createElement('button'); b.className='tabbtn side-top'; b.textContent='Tổng hợp báo cáo'; b.dataset.tab='tonghopbc';
     b.addEventListener('click', function(){ suppress=true; gCM.click(); origThbc.click(); suppress=false; sync(); });
     anchorTop.insertAdjacentElement('afterend', b); anchorTop=b; topBtns.push(b);
+  })();
+  // "Bản thảo P1 (JEP)" — mục cấp 1, ngay dưới "Tổng hợp báo cáo". Iframe chỉ tải khi mở lần đầu (6 MB).
+  (function(){
+    var origBt=document.querySelector('#subnav-chuyenmon .subbtn[data-tab="banthao"]');
+    if(!origBt || origBt.style.display==='none' || !gCM) return;
+    var b=document.createElement('button'); b.className='tabbtn side-top'; b.textContent='Bản thảo P1 (JEP)'; b.dataset.tab='banthao';
+    b.addEventListener('click', function(){ suppress=true; gCM.click(); origBt.click(); suppress=false; sync(); });
+    anchorTop.insertAdjacentElement('afterend', b); anchorTop=b; topBtns.push(b);
+  })();
+  (function(){
+    var f=document.getElementById('banthao-frame');
+    function load(){ if(f && !f.getAttribute('src')) f.setAttribute('src','/manuscript'); }
+    document.addEventListener('click', function(e){ var t=e.target.closest && e.target.closest('[data-tab="banthao"]'); if(t) setTimeout(load,0); }, true);
   })();
   var adm=document.getElementById('groupbtn-admin');
   if(adm && adm.style.display!=='none' && adm.textContent.indexOf('Cài đặt')<0){ adm.insertBefore(document.createTextNode('Cài đặt · '), adm.firstChild); }
