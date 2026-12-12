@@ -507,6 +507,11 @@
   header::before,header::after{content:none}
   header .wrap{padding:0 36px}
   header h1{font-size:1.85rem;font-weight:800;letter-spacing:-.02em;color:var(--navy)}
+  .page-tabs{display:inline-flex;gap:2px;padding:3px;margin:0 0 16px;border:1px solid var(--line,#d8dde3);border-radius:10px;background:rgba(127,127,127,.06)}
+  .page-tabs a{padding:6px 16px;border-radius:7px;font-size:.88rem;font-weight:600;color:var(--muted,#5d667d);text-decoration:none}
+  header .page-tabs a:hover{text-decoration:none;color:var(--navy,#223771);background:rgba(127,127,127,.1)}
+  .page-tabs a.on{background:var(--navy,#223771);color:#fff}
+  header .page-tabs a.on:hover{color:#fff;background:var(--navy,#223771)}
   header .sub{color:var(--muted);opacity:1;font-size:.88rem}
   header a{color:var(--ink);text-decoration:none}
   header a:hover{text-decoration:underline}
@@ -703,6 +708,9 @@
 </script>
 <header>
   <div class="wrap">
+    <!-- Tab cấp trang: Dashboard | Manuscript (chỉ hiện khi chạy trên web; Manuscript = /manuscript sau đăng nhập) -->
+    <nav class="page-tabs" id="page-tabs" aria-label="Trang"><a class="on" href="/dashboard" aria-current="page">Dashboard</a><a href="/manuscript">Manuscript</a></nav>
+    <script>if(!/^https?:$/.test(location.protocol)){var _pt=document.getElementById('page-tabs');if(_pt)_pt.style.display='none';}</script>
     <h1 id="h-ten">Tiến độ đề tài</h1>
     <div class="sub" id="h-sub"></div>
     <div class="hero">
